@@ -1,0 +1,35 @@
+.kereso-tarto {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.kereso-mezo {
+  background-color: #16233A;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  padding: 9px 36px 9px 16px;
+  color: #F1F5F9;
+  font-size: 13px;
+  width: 230px;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.kereso-mezo::placeholder {
+  color: #64748B;
+}
+
+.kereso-mezo:focus {
+  border-color: #F4B942;
+}
+
+.kereso-ikon {
+  position: absolute;
+  right: 13px;
+  width: 16px;
+  height: 16px;
+  color: #64748B;
+  pointer-events: none;
+}

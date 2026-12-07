@@ -1,0 +1,27 @@
+/* CSS FELADATOK */
+
+.oldal-fejlec{
+    background-color: #0E1A2B;
+    border-bottom: 2px solid #F4B942;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+}
+
+@media screen and (max-width: 768px) {
+    .oldal-fejlec{
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+.menu-link{
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.menu-link:hover{
+    color: #F4B942;
+}

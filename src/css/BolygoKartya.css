@@ -1,0 +1,68 @@
+.bolygo-kartya {
+  background-color: #111C2E;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.bolygo-kartya:hover {
+  transform: translateY(-4px);
+  border-color: #F4B942;
+}
+
+.bolygo-kep {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.bolygo-tartalom {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.bolygo-tipus {
+  align-self: flex-start;
+  color: #F4B942;
+  border: 1px solid rgba(244, 185, 66, 0.5);
+  border-radius: 20px;
+  padding: 3px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.bolygo-nev {
+  color: #F1F5F9;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+.bolygo-leiras {
+  color: #94A3B8;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.bolygo-adatok {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.1);
+  color: #CBD5E1;
+  font-size: 12px;
+}

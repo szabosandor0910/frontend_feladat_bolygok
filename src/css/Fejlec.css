@@ -1,0 +1,72 @@
+/* A fejléc ALAP stílusai. A háttérszínt, a szegélyt, a flex elrendezést,
+   a belső margót és a reszponzív viselkedést a vizsgázó az exam.css-ben írja meg! */
+
+.oldal-fejlec {
+  min-height: 70px;
+  width: 100%;
+}
+
+.fejlec-logo {
+  display: flex;
+  align-items: center;
+}
+
+.fejlec-cim {
+  color: #F4B942;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.fejlec-menu {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+/* A szöveg dekorációját, a nagybetűsítést, a betűközt és a hover színt
+   a vizsgázó az exam.css-ben állítja be! */
+.menu-link {
+  color: #94A3B8;
+  font-size: 13px;
+  font-weight: 600;
+  padding-bottom: 6px;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.menu-link.aktiv {
+  color: #F1F5F9;
+}
+
+.menu-link.aktiv::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #F4B942;
+}
+
+.fejlec-jobb {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profil-ikon {
+  width: 26px;
+  height: 26px;
+  color: #F4B942;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .fejlec-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}

@@ -1,0 +1,97 @@
+.oldal-lablec {
+  background-color: #0B1322;
+  color: #94A3B8;
+  padding: 60px 40px 20px 40px;
+  margin-top: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.lablec-racs {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.lablec-oszlop {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lablec-marka {
+  color: #F4B942;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0 0 5px 0;
+}
+
+.lablec-cim {
+  color: #F1F5F9;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  margin: 0 0 5px 0;
+}
+
+.lablec-leiras {
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 85%;
+  margin: 0;
+}
+
+.lablec-link {
+  color: #94A3B8;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.lablec-link:hover {
+  color: #F1F5F9;
+}
+
+.lablec-info {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.lablec-ikonsor {
+  display: flex;
+  gap: 15px;
+}
+
+.lablec-ikon {
+  width: 18px;
+  height: 18px;
+  color: #94A3B8;
+}
+
+.lablec-also-sav {
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 25px;
+  font-size: 10px;
+  color: #64748B;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+
+@media screen and (max-width: 900px) {
+  .lablec-racs {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .lablec-racs {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .oldal-lablec {
+    padding: 40px 20px;
+  }
+}

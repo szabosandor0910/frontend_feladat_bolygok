@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nev": "Merkúr",
+    "tipus": "Kőzetbolygó",
+    "leiras": "A Naprendszer legkisebb és a Naphoz legközelebb keringő bolygója. Számottevő légköre nincs, ezért felszíne nappal 430 °C fölé hevül, éjszaka pedig -180 °C alá hűl. Egy keringése mindössze 88 napig tart.",
+    "atmero": 4879,
+    "tavolsag": 57.9,
+    "kepUrl": "kepek/merkur.jpg"
+  },
+  {
+    "id": 2,
+    "nev": "Vénusz",
+    "tipus": "Kőzetbolygó",
+    "leiras": "Sűrű, szén-dioxidban gazdag légköre miatt erős üvegházhatás uralkodik rajta, így ez a Naprendszer legforróbb felszínű bolygója. Tengelye körül a legtöbb bolygóval ellentétes irányban forog. A Hold után az éjszakai égbolt legfényesebb égiteste.",
+    "atmero": 12104,
+    "tavolsag": 108.2,
+    "kepUrl": "kepek/venusz.jpg"
+  },
+  {
+    "id": 3,
+    "nev": "Föld",
+    "tipus": "Kőzetbolygó",
+    "leiras": "Az egyetlen ismert égitest, amelyen élet található. Felszínének mintegy 71%-át víz borítja, légköre nitrogénből és oxigénből áll. Egyetlen természetes kísérője a Hold.",
+    "atmero": 12756,
+    "tavolsag": 149.6,
+    "kepUrl": "kepek/fold.jpg"
+  },
+  {
+    "id": 4,
+    "nev": "Mars",
+    "tipus": "Kőzetbolygó",
+    "leiras": "A vörös bolygó színét a felszínén található vas-oxid adja. Itt található a Naprendszer legmagasabb ismert vulkánja, az Olympus Mons. Két kis holdja a Phobosz és a Deimosz.",
+    "atmero": 6792,
+    "tavolsag": 228.0,
+    "kepUrl": "kepek/mars.jpg"
+  },
+  {
+    "id": 5,
+    "nev": "Jupiter",
+    "tipus": "Gázóriás",
+    "leiras": "A Naprendszer legnagyobb bolygója: tömege több mint kétszerese az összes többi bolygó együttes tömegének. Leghíresebb jelensége a Nagy Vörös Folt, egy évszázadok óta tomboló óriási vihar.",
+    "atmero": 142984,
+    "tavolsag": 778.5,
+    "kepUrl": "kepek/jupiter.jpg"
+  },
+  {
+    "id": 6,
+    "nev": "Szaturnusz",
+    "tipus": "Gázóriás",
+    "leiras": "Látványos gyűrűrendszere főként jégből és kőzetdarabokból áll. Átlagos sűrűsége kisebb, mint a vízé. Legnagyobb holdja, a Titán, vastag légkörrel rendelkezik.",
+    "atmero": 120536,
+    "tavolsag": 1432.0,
+    "kepUrl": "kepek/szaturnusz.jpg"
+  },
+  {
+    "id": 7,
+    "nev": "Uránusz",
+    "tipus": "Jégóriás",
+    "leiras": "Forgástengelye közel 98 fokban megdőlt, ezért szinte az oldalán fekve kering a Nap körül. Kékeszöld színét a légkörében lévő metán okozza. William Herschel fedezte fel 1781-ben.",
+    "atmero": 51118,
+    "tavolsag": 2867.0,
+    "kepUrl": "kepek/uranusz.jpg"
+  },
+  {
+    "id": 8,
+    "nev": "Neptunusz",
+    "tipus": "Jégóriás",
+    "leiras": "A Naptól legtávolabb keringő bolygó, amelyet 1846-ban matematikai számítások alapján fedeztek fel. Légkörében a Naprendszer leggyorsabb szelei fújnak. Legnagyobb holdja, a Triton, a bolygó forgásával ellentétes irányban kering.",
+    "atmero": 49528,
+    "tavolsag": 4515.0,
+    "kepUrl": "kepek/neptunusz.jpg"
+  }
+]
